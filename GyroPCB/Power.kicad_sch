@@ -2299,7 +2299,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Fuse"
+		(property "Value" "Fuse Value"
 			(at 146.05 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
