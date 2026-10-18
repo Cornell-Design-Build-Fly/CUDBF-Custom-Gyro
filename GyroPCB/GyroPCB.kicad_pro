@@ -661,7 +661,7 @@
         "uuid": "8d7e6496-182f-420c-ac52-b93dd04fcac6"
       }
     ],
-    "used_designators": "J1-20,AIL1-2,#PWR1-24,C1-9,Receiver1-2,R1-2,U1-4,F1,ReceiverInputs1,L1-2",
+    "used_designators": "L1-2,ReceiverInputs1,F1,U1-4,R1-2,Receiver1-2,C1-9,#PWR1-24,AIL1-2,J1-20",
     "variants": []
   },
   "sheets": [
