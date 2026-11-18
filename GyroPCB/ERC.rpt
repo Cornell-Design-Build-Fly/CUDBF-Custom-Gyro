@@ -1,0 +1,25 @@
+ERC report (2026-11-18T13:05:47, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+
+***** Sheet /Power/
+
+***** Sheet /Gyro Input/
+[pin_to_pin]: Pins of type Output and Output are connected
+    ; error
+    @(4950 mils, 5500 mils): Symbol U4 Pin 10 [SDO2, Output, Line]
+    @(4950 mils, 5400 mils): Symbol U4 Pin 15 [SDO1, Output, Line]
+
+***** Sheet /MCU/
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(6850 mils, 3950 mils): Symbol U3 Pin 21 [VDDA, Power input, Line]
+
+ ** ERC messages: 2  Errors 2  Warnings 0
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
