@@ -5,6 +5,135 @@
 	(uuid "ebfeed11-458f-4fcb-8ace-3045fc5b5aa1")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Connector_Generic:Conn_01x01"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x01"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x01_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x03"
 			(pin_names
 				(offset 1.016)
@@ -2477,7 +2606,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 77.47) (xy 128.27 69.85)
+			(xy 129.54 76.2) (xy 129.54 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2497,7 +2626,17 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 100.33) (xy 271.78 100.33)
+			(xy 128.27 76.2) (xy 128.27 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2dd70edc-8b4e-4d9a-90f4-524d19d8b872")
+	)
+	(wire
+		(pts
+			(xy 256.54 113.03) (xy 275.59 113.03)
 		)
 		(stroke
 			(width 0)
@@ -2907,7 +3046,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 134.62) (xy 248.92 100.33)
+			(xy 256.54 134.62) (xy 256.54 113.03)
 		)
 		(stroke
 			(width 0)
@@ -2957,7 +3096,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 134.62) (xy 151.13 134.62)
+			(xy 256.54 134.62) (xy 151.13 134.62)
 		)
 		(stroke
 			(width 0)
@@ -3037,7 +3176,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 69.85) (xy 264.16 69.85)
+			(xy 129.54 78.74) (xy 265.43 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3217,6 +3356,16 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 76.2) (xy 128.27 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7df9cbf-24a5-4764-9a76-9e3ccba07f9b")
+	)
+	(wire
+		(pts
 			(xy 140.97 113.03) (xy 140.97 121.92)
 		)
 		(stroke
@@ -3315,30 +3464,6 @@
 		)
 		(uuid "f3a841a3-9c67-4815-a21a-14a3265cf674")
 	)
-	(global_label "IMU_MISO"
-		(shape input)
-		(at 271.78 100.33 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "278660f6-34b2-4741-bdaf-a05de59cff9b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 283.7157 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "IMU_SCK"
 		(shape input)
 		(at 271.78 105.41 0)
@@ -3376,30 +3501,6 @@
 		(uuid "52a16ea9-586d-4936-99e0-248fc2190b40")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 207.1528 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "IMU_CS1"
-		(shape input)
-		(at 264.16 69.85 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "7954ae94-755d-49e3-a9d9-cd431b5fe662")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 275.1885 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3777,6 +3878,83 @@
 			(project "GyroPCB"
 				(path "/8d7e6496-182f-420c-ac52-b93dd04fcac6/09ab6670-64dd-4946-a506-0f37f64c20eb"
 					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 270.51 113.03 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3378cc43-55cc-4f7f-bc74-eb6be29a120a")
+		(property "Reference" "J9"
+			(at 270.51 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MISO_Connect"
+			(at 270.51 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 270.51 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 270.51 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 270.51 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4a4d8f20-66ad-4b35-876b-aa804d4d51de")
+		)
+		(instances
+			(project "GyroPCB"
+				(path "/8d7e6496-182f-420c-ac52-b93dd04fcac6/09ab6670-64dd-4946-a506-0f37f64c20eb"
+					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -4562,6 +4740,83 @@
 			(project "GyroPCB"
 				(path "/8d7e6496-182f-420c-ac52-b93dd04fcac6/09ab6670-64dd-4946-a506-0f37f64c20eb"
 					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 260.35 78.74 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a9631454-40c6-4ea9-8295-e91e9db30ff6")
+		(property "Reference" "J10"
+			(at 260.35 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CS1"
+			(at 260.35 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 260.35 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 260.35 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 260.35 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7a4ab281-1963-4844-93e6-bf5a5c2d7dc6")
+		)
+		(instances
+			(project "GyroPCB"
+				(path "/8d7e6496-182f-420c-ac52-b93dd04fcac6/09ab6670-64dd-4946-a506-0f37f64c20eb"
+					(reference "J10")
 					(unit 1)
 				)
 			)
